@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What's For Dinner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar-container">
+      <div class="brand">
+        <div class="brand-icon">
+          <i class="fa-solid fa-utensils"></i>
+        </div>
+        <div class="brand-text">
+          <h1 class="brand-title">What's For Dinner</h1>
+          <p class="brand-subtitle">Your daily meal inspiration</p>
+        </div>
+      </div>
+
+      <nav class="nav-actions">
+        <button type="button" class="nav-icon-btn" aria-label="Saved Recipes" title="Saved Recipes">
+          <i class="fa-solid fa-bookmark"></i>
+        </button>
+        <button type="button" class="nav-icon-btn" aria-label="Recent Recipes" title="Recent">
+          <i class="fa-solid fa-clock-rotate-left"></i>
+        </button>
+        <button type="button" class="nav-icon-btn" aria-label="Settings" title="Settings">
+          <i class="fa-solid fa-gear"></i>
+        </button>
+        <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-4.jpg" alt="Profile" class="profile-avatar">
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-wrapper">
+    <section class="recipe-card">
+      <div class="recipe-media">
+        <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/c987e47793-062e728ad4ccc343589c.png" alt="Creamy Spaghetti Carbonara" class="recipe-image" id="meal-image">
+
+        <div class="rating-badge">
+          <i class="fa-solid fa-star rating-star"></i>
+          <span class="rating-score" id="meal-rating">4.8</span>
+          <span class="rating-reviews" id="meal-reviews">(234 reviews)</span>
+        </div>
+
+        <div class="stats-overlay">
+          <div class="stat-item">
+            <i class="fa-solid fa-clock stat-icon-prep"></i>
+            <span class="stat-label">Prep Time</span>
+            <strong class="stat-value" id="prep-time">15 min</strong>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <i class="fa-solid fa-fire-burner stat-icon-cook"></i>
+            <span class="stat-label">Cook Time</span>
+            <strong class="stat-value" id="cook-time">20 min</strong>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <i class="fa-solid fa-users stat-icon-servings"></i>
+            <span class="stat-label">Servings</span>
+            <strong class="stat-value" id="servings">4 people</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="recipe-content">
+        <div class="recipe-top-bar">
+          <div class="badges-group">
+            <span class="badge badge-easy" id="meal-difficulty">Easy</span>
+            <span class="badge badge-cuisine" id="meal-cuisine">Italian</span>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="icon-action-btn" aria-label="Bookmark" title="Bookmark">
+              <i class="fa-solid fa-bookmark"></i>
+            </button>
+            <button type="button" class="icon-action-btn" aria-label="Share" title="Share">
+              <i class="fa-solid fa-share-nodes"></i>
+            </button>
+          </div>
+        </div>
+
+        <h2 class="recipe-title" id="meal-title">Creamy Spaghetti Carbonara</h2>
+        <p class="recipe-description" id="meal-description">A classic Italian pasta dish with eggs, cheese, and pancetta</p>
+
+        <div class="prep-warning hidden" id="prep-warning">
+          <i class="fa-solid fa-triangle-exclamation warning-icon"></i>
+          <div class="warning-text-group">
+            <strong class="warning-title">Extended Preparation Time</strong>
+            <p class="warning-desc">This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+          </div>
+        </div>
+
+        <div class="tabs-bar">
+          <button type="button" class="tab-btn active" data-tab="ingredients">
+            <i class="fa-solid fa-list-check"></i>
+            <span>Ingredients</span>
+          </button>
+          <button type="button" class="tab-btn" data-tab="instructions">
+            <i class="fa-solid fa-book-open"></i>
+            <span>Instructions</span>
+          </button>
+          <button type="button" class="tab-btn" data-tab="nutrition">
+            <i class="fa-solid fa-chart-pie"></i>
+            <span>Nutrition</span>
+          </button>
+          <button type="button" class="tab-btn" data-tab="tips">
+            <i class="fa-solid fa-lightbulb"></i>
+            <span>Chef's Tips</span>
+          </button>
+        </div>
+
+        <div class="tab-panels">
+          <div class="tab-panel active" id="panel-ingredients">
+            <ul class="ingredients-box" id="ingredients-list"></ul>
+          </div>
+
+          <div class="tab-panel" id="panel-instructions">
+            <ol class="instructions-list" id="instructions-list"></ol>
+          </div>
+
+          <div class="tab-panel" id="panel-nutrition">
+            <div class="nutrition-grid" id="nutrition-grid"></div>
+          </div>
+
+          <div class="tab-panel" id="panel-tips">
+            <div class="tips-list" id="tips-list"></div>
+          </div>
+        </div>
+
+        <div class="recipe-footer">
+          <button type="button" class="random-btn" id="random-btn">
+            <i class="fa-solid fa-shuffle"></i>
+            <span>Try Another Recipe</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
